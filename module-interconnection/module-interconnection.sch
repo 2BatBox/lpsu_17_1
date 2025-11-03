@@ -1,0 +1,115 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Connector_Generic:Conn_01x03 J?
+U 1 1 665CEACA
+P 1900 2500
+F 0 "J?" H 1818 2175 50  0000 C CNN
+F 1 "AC 230V" H 1818 2266 50  0000 C CNN
+F 2 "" H 1900 2500 50  0001 C CNN
+F 3 "~" H 1900 2500 50  0001 C CNN
+	1    1900 2500
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:Earth #PWR?
+U 1 1 665CF9C6
+P 1450 3000
+F 0 "#PWR?" H 1450 2750 50  0001 C CNN
+F 1 "Earth" H 1450 2850 50  0001 C CNN
+F 2 "" H 1450 3000 50  0001 C CNN
+F 3 "~" H 1450 3000 50  0001 C CNN
+	1    1450 3000
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:Transformer_1P_1S T?
+U 1 1 665D044F
+P 3000 2500
+F 0 "T?" H 3000 2881 50  0000 C CNN
+F 1 "Transformer_1P_1S" H 3000 2790 50  0000 C CNN
+F 2 "" H 3000 2500 50  0001 C CNN
+F 3 "~" H 3000 2500 50  0001 C CNN
+	1    3000 2500
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:D D?
+U 1 1 665D15E2
+P 4050 2250
+F 0 "D?" V 4004 2329 50  0000 L CNN
+F 1 "D" V 4095 2329 50  0000 L CNN
+F 2 "" H 4050 2250 50  0001 C CNN
+F 3 "~" H 4050 2250 50  0001 C CNN
+	1    4050 2250
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:D D?
+U 1 1 665D2611
+P 4450 2250
+F 0 "D?" V 4404 2329 50  0000 L CNN
+F 1 "D" V 4495 2329 50  0000 L CNN
+F 2 "" H 4450 2250 50  0001 C CNN
+F 3 "~" H 4450 2250 50  0001 C CNN
+	1    4450 2250
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:D D?
+U 1 1 665D27CE
+P 4050 2750
+F 0 "D?" V 4004 2829 50  0000 L CNN
+F 1 "D" V 4095 2829 50  0000 L CNN
+F 2 "" H 4050 2750 50  0001 C CNN
+F 3 "~" H 4050 2750 50  0001 C CNN
+	1    4050 2750
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:D D?
+U 1 1 665D29AA
+P 4450 2750
+F 0 "D?" V 4404 2829 50  0000 L CNN
+F 1 "D" V 4495 2829 50  0000 L CNN
+F 2 "" H 4450 2750 50  0001 C CNN
+F 3 "~" H 4450 2750 50  0001 C CNN
+	1    4450 2750
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:CP C?
+U 1 1 665D2B94
+P 4950 2500
+F 0 "C?" H 5068 2546 50  0000 L CNN
+F 1 "CP" H 5068 2455 50  0000 L CNN
+F 2 "" H 4988 2350 50  0001 C CNN
+F 3 "~" H 4950 2500 50  0001 C CNN
+	1    4950 2500
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:Fuse F?
+U 1 1 665D320F
+P 5450 2250
+F 0 "F?" V 5253 2250 50  0000 C CNN
+F 1 "Fuse" V 5344 2250 50  0000 C CNN
+F 2 "" V 5380 2250 50  0001 C CNN
+F 3 "~" H 5450 2250 50  0001 C CNN
+	1    5450 2250
+	0    1    1    0   
+$EndComp
+$EndSCHEMATC

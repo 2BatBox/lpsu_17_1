@@ -1,0 +1,676 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr A4 8268 11693 portrait
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Device:R R3
+U 1 1 62B8CEAD
+P 3700 2900
+F 0 "R3" H 3770 2946 50  0000 L CNN
+F 1 "trim" H 3770 2855 50  0000 L CNN
+F 2 "lut_foorprints:LUT_R_L9.9mm_D3.6mm_P12.70mm_Horizontal" V 3630 2900 50  0001 C CNN
+F 3 "~" H 3700 2900 50  0001 C CNN
+	1    3700 2900
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R_POT RV2
+U 1 1 62B90126
+P 5650 3400
+F 0 "RV2" H 5581 3446 50  0000 R CNN
+F 1 "47" H 5581 3355 50  0000 R CNN
+F 2 "lut_foorprints:LUT_RPot_SP3-38B_Horizontal" H 5650 3400 50  0001 C CNN
+F 3 "~" H 5650 3400 50  0001 C CNN
+	1    5650 3400
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Device:R R7
+U 1 1 62B90BDA
+P 5650 3900
+F 0 "R7" H 5720 3946 50  0000 L CNN
+F 1 "4k7" H 5720 3855 50  0000 L CNN
+F 2 "lut_foorprints:LUT_R_L9.9mm_D3.6mm_P12.70mm_Horizontal" V 5580 3900 50  0001 C CNN
+F 3 "~" H 5650 3900 50  0001 C CNN
+	1    5650 3900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5650 3550 5650 3750
+Text GLabel 6500 2650 2    50   Input ~ 0
+V+10.00
+$Comp
+L Device:D_Zener D3
+U 1 1 62B976B0
+P 3250 3900
+F 0 "D3" V 3204 3980 50  0000 L CNN
+F 1 "КС156А" V 3350 4000 50  0000 L CNN
+F 2 "lut_foorprints:LUT_D_H7.0_W9.0_P30.48_Horizontal" H 3250 3900 50  0001 C CNN
+F 3 "~" H 3250 3900 50  0001 C CNN
+	1    3250 3900
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:C C6
+U 1 1 62CCC604
+P 6100 2900
+F 0 "C6" H 6215 2946 50  0000 L CNN
+F 1 "100n" H 6215 2855 50  0000 L CNN
+F 2 "lut_foorprints:LUT_C_Rect_L10.3mm_W5.0mm_P7.50mm" H 6138 2750 50  0001 C CNN
+F 3 "~" H 6100 2900 50  0001 C CNN
+	1    6100 2900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6100 3050 6100 3150
+Wire Wire Line
+	6100 2750 6100 2650
+$Comp
+L Mechanical:MountingHole H2
+U 1 1 62C8C01B
+P 6500 3900
+F 0 "H2" H 6600 3946 50  0000 L CNN
+F 1 "MountingHole" H 6600 3855 50  0000 L CNN
+F 2 "MountingHole:MountingHole_3.2mm_M3" H 6500 3900 50  0001 C CNN
+F 3 "~" H 6500 3900 50  0001 C CNN
+	1    6500 3900
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR011
+U 1 1 62C74395
+P 6100 3150
+F 0 "#PWR011" H 6100 2900 50  0001 C CNN
+F 1 "GND" H 6105 2977 50  0000 C CNN
+F 2 "" H 6100 3150 50  0001 C CNN
+F 3 "" H 6100 3150 50  0001 C CNN
+	1    6100 3150
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR013
+U 1 1 62C78DE2
+P 6550 1800
+F 0 "#PWR013" H 6550 1550 50  0001 C CNN
+F 1 "GND" H 6555 1627 50  0000 C CNN
+F 2 "" H 6550 1800 50  0001 C CNN
+F 3 "" H 6550 1800 50  0001 C CNN
+	1    6550 1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x01 J1
+U 1 1 62D9410A
+P 6100 1200
+F 0 "J1" H 6018 975 50  0000 C CNN
+F 1 "Conn_01x01" H 6018 1066 50  0000 C CNN
+F 2 "lut_foorprints:LUT_Wire_Clip_2_P2.54mm" H 6100 1200 50  0001 C CNN
+F 3 "~" H 6100 1200 50  0001 C CNN
+	1    6100 1200
+	-1   0    0    1   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x01 J2
+U 1 1 62D97A64
+P 6100 1700
+F 0 "J2" H 6018 1475 50  0000 C CNN
+F 1 "Conn_01x01" H 6018 1566 50  0000 C CNN
+F 2 "lut_foorprints:LUT_Wire_Clip_2_P2.54mm" H 6100 1700 50  0001 C CNN
+F 3 "~" H 6100 1700 50  0001 C CNN
+	1    6100 1700
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	6300 1700 6550 1700
+Wire Wire Line
+	6550 1700 6550 1800
+Wire Wire Line
+	6300 1200 6550 1200
+Wire Wire Line
+	6550 1200 6550 1100
+$Comp
+L Mechanical:MountingHole H1
+U 1 1 62E61BA4
+P 6500 3650
+F 0 "H1" H 6600 3696 50  0000 L CNN
+F 1 "MountingHole" H 6600 3605 50  0000 L CNN
+F 2 "MountingHole:MountingHole_3.2mm_M3" H 6500 3650 50  0001 C CNN
+F 3 "~" H 6500 3650 50  0001 C CNN
+	1    6500 3650
+	1    0    0    -1  
+$EndComp
+$Comp
+L Mechanical:MountingHole H3
+U 1 1 62E65B0F
+P 6500 4150
+F 0 "H3" H 6600 4196 50  0000 L CNN
+F 1 "MountingHole" H 6600 4105 50  0000 L CNN
+F 2 "MountingHole:MountingHole_3.2mm_M3" H 6500 4150 50  0001 C CNN
+F 3 "~" H 6500 4150 50  0001 C CNN
+	1    6500 4150
+	1    0    0    -1  
+$EndComp
+$Comp
+L Mechanical:MountingHole H4
+U 1 1 62E69AA6
+P 6500 4400
+F 0 "H4" H 6600 4446 50  0000 L CNN
+F 1 "MountingHole" H 6600 4355 50  0000 L CNN
+F 2 "MountingHole:MountingHole_3.2mm_M3" H 6500 4400 50  0001 C CNN
+F 3 "~" H 6500 4400 50  0001 C CNN
+	1    6500 4400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3700 2650 5200 2650
+$Comp
+L Device:R R6
+U 1 1 62D30586
+P 5650 2900
+F 0 "R6" H 5720 2946 50  0000 L CNN
+F 1 "3k7" H 5720 2855 50  0000 L CNN
+F 2 "lut_foorprints:LUT_R_L9.9mm_D3.6mm_P12.70mm_Horizontal" V 5580 2900 50  0001 C CNN
+F 3 "~" H 5650 2900 50  0001 C CNN
+	1    5650 2900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5650 2650 5650 2750
+$Comp
+L Device:R R5
+U 1 1 62D3DDA8
+P 4450 3900
+F 0 "R5" H 4520 3946 50  0000 L CNN
+F 1 "50k" H 4520 3855 50  0000 L CNN
+F 2 "lut_foorprints:LUT_R_L9.9mm_D3.6mm_P12.70mm_Horizontal" V 4380 3900 50  0001 C CNN
+F 3 "~" H 4450 3900 50  0001 C CNN
+	1    4450 3900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4450 3600 4450 3750
+Wire Wire Line
+	4150 1450 4150 1550
+Wire Wire Line
+	4750 1450 4750 1550
+Wire Wire Line
+	3250 2650 3700 2650
+$Comp
+L Connector_Generic:Conn_01x01 J3
+U 1 1 62DD3F57
+P 6100 2200
+F 0 "J3" H 6018 1975 50  0000 C CNN
+F 1 "Conn_01x01" H 6018 2066 50  0000 C CNN
+F 2 "lut_foorprints:LUT_Wire_Clip_2_P2.54mm" H 6100 2200 50  0001 C CNN
+F 3 "~" H 6100 2200 50  0001 C CNN
+	1    6100 2200
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	6300 2200 6500 2200
+$Comp
+L power:+VSW #PWR05
+U 1 1 64A161CB
+P 2800 1500
+F 0 "#PWR05" H 2800 1350 50  0001 C CNN
+F 1 "+VSW" H 2815 1673 50  0000 C CNN
+F 2 "" H 2800 1500 50  0001 C CNN
+F 3 "" H 2800 1500 50  0001 C CNN
+	1    2800 1500
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+VSW #PWR012
+U 1 1 64A2B2FE
+P 6550 1100
+F 0 "#PWR012" H 6550 950 50  0001 C CNN
+F 1 "+VSW" H 6565 1273 50  0000 C CNN
+F 2 "" H 6550 1100 50  0001 C CNN
+F 3 "" H 6550 1100 50  0001 C CNN
+	1    6550 1100
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+VSW #PWR07
+U 1 1 64A32D1B
+P 4150 1450
+F 0 "#PWR07" H 4150 1300 50  0001 C CNN
+F 1 "+VSW" H 4165 1623 50  0000 C CNN
+F 2 "" H 4150 1450 50  0001 C CNN
+F 3 "" H 4150 1450 50  0001 C CNN
+	1    4150 1450
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+VSW #PWR09
+U 1 1 64A33DFC
+P 4750 1450
+F 0 "#PWR09" H 4750 1300 50  0001 C CNN
+F 1 "+VSW" H 4765 1623 50  0000 C CNN
+F 2 "" H 4750 1450 50  0001 C CNN
+F 3 "" H 4750 1450 50  0001 C CNN
+	1    4750 1450
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+VSW #PWR03
+U 1 1 64A1B82B
+P 2100 2650
+F 0 "#PWR03" H 2100 2500 50  0001 C CNN
+F 1 "+VSW" H 2115 2823 50  0000 C CNN
+F 2 "" H 2100 2650 50  0001 C CNN
+F 3 "" H 2100 2650 50  0001 C CNN
+	1    2100 2650
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR04
+U 1 1 62C6A9C7
+P 2100 4150
+F 0 "#PWR04" H 2100 3900 50  0001 C CNN
+F 1 "GND" H 2105 3977 50  0000 C CNN
+F 2 "" H 2100 4150 50  0001 C CNN
+F 3 "" H 2100 4150 50  0001 C CNN
+	1    2100 4150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2100 4050 2100 4150
+Wire Wire Line
+	2100 2650 2100 2750
+$Comp
+L Device:D D2
+U 1 1 62B80D70
+P 2400 3650
+F 0 "D2" H 2400 3750 50  0000 C CNN
+F 1 "D" H 2400 3524 50  0000 C CNN
+F 2 "lut_foorprints:LUT_D_P7.62mm_Horizontal" H 2400 3650 50  0001 C CNN
+F 3 "~" H 2400 3650 50  0001 C CNN
+	1    2400 3650
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:D_Zener D1
+U 1 1 62B7AC08
+P 2100 3900
+F 0 "D1" V 2054 3980 50  0000 L CNN
+F 1 "2v7" V 2250 4000 50  0000 L CNN
+F 2 "lut_foorprints:LUT_D_P7.62mm_Horizontal" H 2100 3900 50  0001 C CNN
+F 3 "~" H 2100 3900 50  0001 C CNN
+	1    2100 3900
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R1
+U 1 1 62B7A319
+P 2100 2900
+F 0 "R1" H 2170 2946 50  0000 L CNN
+F 1 "6k8" H 2170 2855 50  0000 L CNN
+F 2 "lut_foorprints:LUT_R_L9.9mm_D3.6mm_P12.70mm_Horizontal" V 2030 2900 50  0001 C CNN
+F 3 "~" H 2100 2900 50  0001 C CNN
+	1    2100 2900
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R_POT RV1
+U 1 1 65FCA482
+P 3250 3400
+F 0 "RV1" H 3181 3446 50  0000 R CNN
+F 1 "47" H 3181 3355 50  0000 R CNN
+F 2 "lut_foorprints:LUT_RPot_SP3-38B_Horizontal" H 3250 3400 50  0001 C CNN
+F 3 "~" H 3250 3400 50  0001 C CNN
+	1    3250 3400
+	1    0    0    1   
+$EndComp
+Wire Wire Line
+	5200 3050 5200 3400
+Wire Wire Line
+	5200 2650 5200 2750
+Connection ~ 5200 2650
+Wire Wire Line
+	5200 2650 5650 2650
+Wire Wire Line
+	5050 3400 5200 3400
+Connection ~ 5200 3400
+Wire Wire Line
+	5200 3400 5500 3400
+$Comp
+L Device:R R4
+U 1 1 660279CD
+P 3250 2900
+F 0 "R4" H 3320 2946 50  0000 L CNN
+F 1 "1k8" H 3320 2855 50  0000 L CNN
+F 2 "lut_foorprints:LUT_R_L9.9mm_D3.6mm_P12.70mm_Horizontal" V 3180 2900 50  0001 C CNN
+F 3 "~" H 3250 2900 50  0001 C CNN
+	1    3250 2900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3250 2650 3250 2750
+Connection ~ 3250 2650
+Wire Wire Line
+	3700 3400 3850 3400
+Wire Wire Line
+	3400 3400 3700 3400
+Connection ~ 3700 3400
+Wire Wire Line
+	3250 3550 3250 3650
+Wire Wire Line
+	3250 3650 3700 3650
+Wire Wire Line
+	3700 3650 3700 3400
+Connection ~ 3250 3650
+Wire Wire Line
+	3250 3650 3250 3750
+$Comp
+L Device:Q_NPN_EBC Q3
+U 1 1 66133C5E
+P 4050 3400
+F 0 "Q3" H 3900 3500 50  0000 L CNN
+F 1 "S9014" H 3850 3250 50  0000 L CNN
+F 2 "lut_foorprints:LUT_TO-92" H 4250 3500 50  0001 C CNN
+F 3 "~" H 4050 3400 50  0001 C CNN
+	1    4050 3400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4150 3600 4450 3600
+$Comp
+L Device:Q_NPN_EBC Q6
+U 1 1 66137777
+P 4850 3400
+F 0 "Q6" H 4650 3500 50  0000 L CNN
+F 1 "S9014" H 4600 3250 50  0000 L CNN
+F 2 "lut_foorprints:LUT_TO-92" H 5050 3500 50  0001 C CNN
+F 3 "~" H 4850 3400 50  0001 C CNN
+	1    4850 3400
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	4450 3600 4750 3600
+$Comp
+L Device:Q_PNP_EBC Q4
+U 1 1 66151C69
+P 4250 1750
+F 0 "Q4" H 4441 1704 50  0000 L CNN
+F 1 "S9015" H 4441 1795 50  0000 L CNN
+F 2 "lut_foorprints:LUT_TO-92" H 4450 1850 50  0001 C CNN
+F 3 "~" H 4250 1750 50  0001 C CNN
+	1    4250 1750
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:Q_PNP_EBC Q5
+U 1 1 66153792
+P 4650 1750
+F 0 "Q5" H 4840 1704 50  0000 L CNN
+F 1 "S9015" H 4840 1795 50  0000 L CNN
+F 2 "lut_foorprints:LUT_TO-92" H 4850 1850 50  0001 C CNN
+F 3 "~" H 4650 1750 50  0001 C CNN
+	1    4650 1750
+	1    0    0    1   
+$EndComp
+Connection ~ 4450 3600
+Connection ~ 3700 2650
+Wire Wire Line
+	4150 1950 4150 2150
+Wire Wire Line
+	4750 1950 4750 2150
+Wire Wire Line
+	4450 1750 4450 2150
+Wire Wire Line
+	4450 2150 4750 2150
+Connection ~ 4450 1750
+Connection ~ 4750 2150
+Wire Wire Line
+	4750 2150 4750 3200
+$Comp
+L power:GND #PWR010
+U 1 1 62C6D064
+P 5650 4150
+F 0 "#PWR010" H 5650 3900 50  0001 C CNN
+F 1 "GND" H 5655 3977 50  0000 C CNN
+F 2 "" H 5650 4150 50  0001 C CNN
+F 3 "" H 5650 4150 50  0001 C CNN
+	1    5650 4150
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR08
+U 1 1 62D3DDAF
+P 4450 4150
+F 0 "#PWR08" H 4450 3900 50  0001 C CNN
+F 1 "GND" H 4455 3977 50  0000 C CNN
+F 2 "" H 4450 4150 50  0001 C CNN
+F 3 "" H 4450 4150 50  0001 C CNN
+	1    4450 4150
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR06
+U 1 1 62D3965B
+P 3250 4150
+F 0 "#PWR06" H 3250 3900 50  0001 C CNN
+F 1 "GND" H 3255 3977 50  0000 C CNN
+F 2 "" H 3250 4150 50  0001 C CNN
+F 3 "" H 3250 4150 50  0001 C CNN
+	1    3250 4150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5650 4050 5650 4150
+Wire Wire Line
+	4450 4050 4450 4150
+Wire Wire Line
+	3250 4050 3250 4150
+$Comp
+L Device:Q_PNP_EBC Q2
+U 1 1 661BCFCA
+P 3350 2150
+F 0 "Q2" H 3541 2104 50  0000 L CNN
+F 1 "S9015" H 3541 2195 50  0000 L CNN
+F 2 "lut_foorprints:LUT_TO-92" H 3550 2250 50  0001 C CNN
+F 3 "~" H 3350 2150 50  0001 C CNN
+	1    3350 2150
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	3550 2150 3700 2150
+Connection ~ 4150 2150
+Wire Wire Line
+	4150 2150 4150 3200
+Text GLabel 6500 2200 2    50   Input ~ 0
+V+10.00
+$Comp
+L Device:R R2
+U 1 1 661F6D26
+P 2100 3400
+F 0 "R2" H 2170 3446 50  0000 L CNN
+F 1 "6k8" H 2170 3355 50  0000 L CNN
+F 2 "lut_foorprints:LUT_R_L9.9mm_D3.6mm_P12.70mm_Horizontal" V 2030 3400 50  0001 C CNN
+F 3 "~" H 2100 3400 50  0001 C CNN
+	1    2100 3400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2100 3550 2100 3650
+Wire Wire Line
+	2250 3650 2100 3650
+Connection ~ 2100 3650
+Wire Wire Line
+	2100 3650 2100 3750
+Wire Wire Line
+	2550 3650 3250 3650
+$Comp
+L power:GND #PWR02
+U 1 1 662340D8
+P 1650 4150
+F 0 "#PWR02" H 1650 3900 50  0001 C CNN
+F 1 "GND" H 1655 3977 50  0000 C CNN
+F 2 "" H 1650 4150 50  0001 C CNN
+F 3 "" H 1650 4150 50  0001 C CNN
+	1    1650 4150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1650 4050 1650 4150
+Wire Wire Line
+	2100 3050 2100 3150
+Wire Wire Line
+	2100 3650 1650 3650
+Wire Wire Line
+	1650 3650 1650 3750
+$Comp
+L power:GND #PWR01
+U 1 1 66298E95
+P 1200 4150
+F 0 "#PWR01" H 1200 3900 50  0001 C CNN
+F 1 "GND" H 1205 3977 50  0000 C CNN
+F 2 "" H 1200 4150 50  0001 C CNN
+F 3 "" H 1200 4150 50  0001 C CNN
+	1    1200 4150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1200 4050 1200 4150
+Wire Wire Line
+	1200 3150 2100 3150
+Wire Wire Line
+	1200 3150 1200 3750
+Connection ~ 2100 3150
+Wire Wire Line
+	2100 3150 2100 3250
+Wire Notes Line
+	2650 4550 1000 4550
+Wire Notes Line
+	1000 2250 2650 2250
+Wire Notes Line
+	2650 2250 2650 4550
+Text Notes 1150 2600 0    118  ~ 24
+Starter
+$Comp
+L Device:CP C7
+U 1 1 663BB84E
+P 6550 1450
+F 0 "C7" H 6668 1496 50  0000 L CNN
+F 1 "22u" H 6668 1405 50  0000 L CNN
+F 2 "lut_foorprints:LUT_CP_Radial_D5.0mm_P2.50mm" H 6588 1300 50  0001 C CNN
+F 3 "~" H 6550 1450 50  0001 C CNN
+	1    6550 1450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6550 1300 6550 1200
+Connection ~ 6550 1200
+Wire Wire Line
+	6550 1600 6550 1700
+Connection ~ 6550 1700
+Connection ~ 6100 2650
+Wire Wire Line
+	5650 3050 5650 3250
+Wire Wire Line
+	5650 2650 6100 2650
+Connection ~ 5650 2650
+$Comp
+L Device:C C5
+U 1 1 65FF724B
+P 5200 2900
+F 0 "C5" H 5315 2946 50  0000 L CNN
+F 1 "470p" H 5315 2855 50  0000 L CNN
+F 2 "lut_foorprints:LUT_C_Disc_D7.5mm_W2.5mm_P5.00mm" H 5238 2750 50  0001 C CNN
+F 3 "~" H 5200 2900 50  0001 C CNN
+	1    5200 2900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2800 1950 2800 2650
+Wire Wire Line
+	2800 2650 3250 2650
+Wire Wire Line
+	3250 2350 3250 2650
+Wire Wire Line
+	2800 1500 2800 1550
+$Comp
+L Device:Q_PNP_ECB Q1
+U 1 1 661C35BC
+P 2900 1750
+F 0 "Q1" H 3091 1704 50  0000 L CNN
+F 1 "KT639" H 3091 1795 50  0000 L CNN
+F 2 "lut_foorprints:LUT_TO-126-3_Vertical" H 3100 1850 50  0001 C CNN
+F 3 "~" H 2900 1750 50  0001 C CNN
+	1    2900 1750
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	3100 1750 3250 1750
+Wire Wire Line
+	3250 1750 3250 1950
+$Comp
+L Device:C C3
+U 1 1 65FA620D
+P 3700 2400
+F 0 "C3" H 3815 2446 50  0000 L CNN
+F 1 "1n" H 3815 2355 50  0000 L CNN
+F 2 "lut_foorprints:LUT_C_Disc_D7.5mm_W2.5mm_P5.00mm" H 3738 2250 50  0001 C CNN
+F 3 "~" H 3700 2400 50  0001 C CNN
+	1    3700 2400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3700 2150 3700 2250
+Connection ~ 3700 2150
+Wire Wire Line
+	3700 2150 4150 2150
+Wire Wire Line
+	3700 2550 3700 2650
+Wire Wire Line
+	6100 2650 6500 2650
+$Comp
+L Device:CP C1
+U 1 1 65FF3A52
+P 1200 3900
+F 0 "C1" H 1318 3946 50  0000 L CNN
+F 1 "22u" H 1318 3855 50  0000 L CNN
+F 2 "lut_foorprints:LUT_CP_Radial_D5.0mm_P2.50mm" H 1238 3750 50  0001 C CNN
+F 3 "~" H 1200 3900 50  0001 C CNN
+	1    1200 3900
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:CP C2
+U 1 1 65FFEFF8
+P 1650 3900
+F 0 "C2" H 1768 3946 50  0000 L CNN
+F 1 "22u" H 1768 3855 50  0000 L CNN
+F 2 "lut_foorprints:LUT_CP_Radial_D5.0mm_P2.50mm" H 1688 3750 50  0001 C CNN
+F 3 "~" H 1650 3900 50  0001 C CNN
+	1    1650 3900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3700 2650 3700 2750
+Wire Wire Line
+	3250 3050 3250 3150
+Wire Notes Line
+	1000 2250 1000 4550
+Wire Wire Line
+	3250 3150 3700 3150
+Wire Wire Line
+	3700 3150 3700 3050
+Connection ~ 3250 3150
+Wire Wire Line
+	3250 3150 3250 3250
+Text Notes 1000 1150 0    50   ~ 0
+Bad frequency compensation approach since VSW is AC coupled with V+10.00
+$EndSCHEMATC
